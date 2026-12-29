@@ -1,0 +1,1 @@
+# scholarmate-lite
